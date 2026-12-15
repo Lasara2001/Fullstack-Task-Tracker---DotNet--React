@@ -1,6 +1,10 @@
-.env, 
-.env.*
+# Environment files
+
+# Node
 node_modules
+
+# .NET build output
 bin/
 obj/
 .vs/
+config.bat
